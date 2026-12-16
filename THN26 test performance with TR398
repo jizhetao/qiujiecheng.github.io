@@ -1,0 +1,10 @@
+THN26 test performance with TR398
+root
+$kyw0rTH%
+
+admin
+$kyw0rTH%
+
+
+git clone --recurse-submodules git@git01.sdt.com:an/sdtopenwrt.git -b V1R05
+./autobuild/auto_build.sh THN26.V01.oversea
